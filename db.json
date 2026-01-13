@@ -1,0 +1,28 @@
+{
+  "users": [
+    {
+      "nombre": "Usuario de Prueba 2",
+      "correo": "prueba@ejemplo.com",
+      "edad": 25,
+      "id": "1"
+    },
+    {
+      "id": "044c",
+      "nombre": "usuario2",
+      "correo": "usuario@sss",
+      "edad": "122"
+    },
+    {
+      "id": "35d0",
+      "nombre": "usuario 3",
+      "correo": "usuario@example.cl",
+      "edad": "23"
+    },
+    {
+      "id": "c359",
+      "nombre": "usuario 4",
+      "correo": "usuario@prueba.ex",
+      "edad": "45"
+    }
+  ]
+}
